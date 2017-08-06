@@ -1,1 +1,1 @@
-![Concurrency1](https://github.com/Bo-Yuan-Huang/ILA/wiki/modeling/concurrency-1.png)
+![Concurrency1](http://imgur.com/ZnyJfJB)
