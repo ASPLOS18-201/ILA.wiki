@@ -1,2 +1,2 @@
-![Timing1](http://i32.photobucket.com/albums/d2/sub201as18/timing-1_zps6c1punsh.png)
-![Timing2](http://i32.photobucket.com/albums/d2/sub201as18/timing-2_zpsqr51tzvg.png)
+![Timing1](http://imgur.com/284N3Jc.png)
+![Timing2](http://imgur.com/DSQ7W6d.png)
