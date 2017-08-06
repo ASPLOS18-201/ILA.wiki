@@ -1,1 +1,1 @@
-![Concurrency1](http://imgur.com/ZnyJfJB)
+![Concurrency1](http://imgur.com/ZnyJfJB.png)
