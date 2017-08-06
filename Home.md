@@ -2,8 +2,8 @@ Welcome to the ILA wiki!
 
 Using ILA to model different scenarios:
 
-Timing
+* [Timing](https://github.com/ASPLOS18-201/ILA/wiki/Timing)
 
-Interrupt
+* [Interrupt](https://github.com/ASPLOS18-201/ILA/wiki/Interrupt)
 
-Concurrency
+* [Concurrency](https://github.com/ASPLOS18-201/ILA/wiki/Concurrency)
